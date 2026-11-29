@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-sound-system",
+  "kind": "sound_system",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-sound-system/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-system/",
+  "status": "planned"
+}
